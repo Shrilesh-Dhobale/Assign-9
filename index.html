@@ -9,6 +9,24 @@
 </head>
 <body>
     
+    <div id="card">
+        <h1 id="heading">Perimeter Calculator</h1>
+        <div id="input-container">
+            Select Shape:
+            <br>
+            <select id="shape">
+                <option id="choose">--Choose--</option>
+                <option value="rectangle">Rectangle</option>
+            </select>
+            <input type="number" id="length" placeholder="Enter the Length of Rectangle" class="input"/>
+            <input type="number" id="breadth" placeholder="Enter the Breadth of Rectangle" class="input"/>
+            <p id="result" >Perimeter: </p>
+        </div>
+        <div id="btn-container">
+         <button class="btn" onclick="calculatePerimeter()">Perimeter</button>
+         <button class="btn" onclick="clearInputs()">Clear</button>
+         </div>
+    </div>
     
     
 </body>
